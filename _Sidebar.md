@@ -1,2 +1,2 @@
-- [Home](./home)
-- [Testing](./test)
+[Home](./home)
+[Testing](./test)
